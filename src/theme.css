@@ -1,0 +1,370 @@
+body {
+  background-color: var(--light-bg);
+  color: var(--text-dark);
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;           
+  z-index: 1000;
+  background: linear-gradient(90deg, var(--primary-green), var(--primary-blue));
+}
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+  opacity: 0.85;
+}
+.navbar .btn-light{
+  border-radius: 20px;
+  font-weight: 500;
+}
+.navbar .fw-semibold{
+  opacity: 0.9;
+}
+a {
+  color: var(--primary-blue) 
+}
+a:hover {
+  color: blue 
+}
+
+/* Banner */
+.header-banner {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    rgba(76, 175, 147, 0.95),
+    rgba(30, 136, 229, 0.95)
+  );
+  color: #fff;
+  padding: 4.5rem 0;
+  overflow: hidden;
+}
+
+.header-banner h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.header-banner .lead {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 1rem;
+}
+
+.header-banner .btn-primary {
+  background-color: #ffffff;
+  color: var(--primary-blue);
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  margin-top: 1.2rem;
+  transition: all 0.25s ease;
+}
+
+.header-banner .btn-primary:hover {
+  background-color: #e3f2fd;
+  transform: translateY(-2px);
+}
+
+.header-banner img {
+  max-width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 768px) {
+  .header-banner {
+    padding: 3rem 0;
+    text-align: center;
+  }
+
+  .header-banner h1 {
+    font-size: 2rem;
+  }
+
+  .header-banner img {
+    margin-top: 2rem;
+  }
+}
+
+/* Cards */
+.card {
+  padding: 10px;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+.doctor-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #1565c0;
+}
+
+.btn-outline-primary {
+  color: var(--primary-green);
+  border-color: var(--primary-green);
+}
+.btn-outline-primary:hover {
+  background-color: var(--primary-green);
+  color: #fff;
+}
+
+h2, h3, h4 {
+  color: var(--primary-blue);
+}
+
+/* Success */
+.success-card {
+  border-radius: 20px;
+  padding: 1rem;
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f5f9fc
+  );
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(
+    135deg,
+    var(--primary-green),
+    var(--primary-blue)
+  );
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.success-title {
+  color: var(--primary-blue);
+  font-weight: 700;
+}
+
+.success-details {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid lightgray;
+  padding: 1rem;
+  padding-left: 60px;
+  margin-top: 1.2rem;
+  box-shadow: inset 0 0 0 1px #e9ecef;
+}
+
+.success-details p {
+  text-align: left;
+  margin-bottom: 0.4rem;
+  font-weight: bold;
+  color: var(--text-dark);
+}
+
+.success-details strong {
+  color:black;
+}
+
+.success-actions {
+  margin-top: 1.8rem;
+}
+
+/* Popular Specialties */
+.specialties-section {
+  background: linear-gradient(135deg, #f4fbf9, #eef6fd );
+}
+
+.section-title {
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.section-subtitle {
+  font-size: 0.95rem;
+  color: #6c757d;
+  margin-top: 0.4rem;
+}
+
+/* Specialty card */
+.specialty-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  height: 90px;
+  border-radius: 16px;
+  background: #ffffff;
+
+  font-weight: 600;
+  color: var(--primary-blue);
+  text-decoration: none;
+
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.specialty-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    var(--primary-green),
+    var(--primary-blue)
+  );
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  z-index: 0;
+}
+
+.specialty-card span {
+  position: relative;
+  z-index: 1;
+}
+
+.specialty-card:hover::before {
+  opacity: 1;
+}
+
+.specialty-card:hover {
+  transform: translateY(-6px);
+  color: #ffffff;
+}
+
+/* Top doctors section */
+.top-doctors-section {
+  background: #ffffff;
+}
+
+.card-doctor {
+  overflow: hidden;
+  border-radius: 18px;
+  padding: 12px;
+  background: #fff;
+  transition: all 0.25s ease;
+}
+
+.card-doctor:hover {
+  transform: translateY(-8px);
+}
+
+/* Doctor image */
+.doctor-img {
+  height: 200px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* Doctor name */
+.card-doctor h5 {
+  margin-top: 12px;
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+/* Specialty badge */
+.specialty-badge {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  background: rgba(76, 175, 147, 0.12);
+  color: var(--primary-green);
+  font-weight: 500;
+}
+
+/* Book button */
+.card-doctor .btn {
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+/* View all */
+.view-all-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--primary-blue);
+}
+
+.view-all-link:hover {
+  text-decoration: underline;
+}
+
+
+/* Footer */
+
+.app-footer {
+  background: linear-gradient(90deg, #0f2a44, #102A43);
+  color: #ffffff;
+  padding: 3rem 0 1.5rem;
+  margin-top: 4rem;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #e3f2fd;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.4rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.15);
+  margin: 1.8rem 0 1rem;
+}
+
+.footer-copy {
+  color: rgba(255, 255, 255, 0.7);
+}

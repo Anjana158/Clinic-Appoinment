@@ -1,0 +1,65 @@
+/* :root{
+  --primary-green: #4CAF93;   
+  --primary-blue: #1E88E5;    
+  --light-bg: #F5F9FC;
+  --card-bg: #FFFFFF;
+  --text-dark: #263238;
+  --muted-text: #607D8B;
+}
+body{
+  background-color: #f8f9fa;
+}
+.app-root{
+  font-family: Inter,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.header-banner{
+  background: linear-gradient(90deg,#0d6efd22,#0d6efd11);
+}
+  .header-banner{
+  background: linear-gradient(90deg, #cdfff1, hsl(208, 49%, 76%))
+}
+.header-banner img{
+    padding: 5px;
+    border-radius: 10px;
+}
+.card-doctor{
+  transition: transform .12s ease;
+  box-shadow: .12s ease;
+}
+.card-doctor:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(13,110,253,0.12);
+}
+.doctor-img{
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.slot-btn{
+  margin: 4px;
+}
+.footer{
+  background: #fff;
+  border-top: 1px solid #e9ecef;
+  padding: 1rem 0;
+}  */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --primary-green: #4CAF93;
+  --primary-blue: #1E88E5;
+  --light-bg: #F5F9FC;
+  --card-bg: #FFFFFF;
+  --text-dark: #263238;
+  --muted-text: #607D8B;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
