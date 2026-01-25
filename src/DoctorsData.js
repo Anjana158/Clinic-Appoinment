@@ -7,7 +7,7 @@ const doctors = [
         experience: 15,
         location: 'Kochi',
         about: 'MBBS, MD (Cardiology). Focus on non-invasive cardiology and lifestyle medicine.',
-        image: '/doctor1.jpg',
+        image: '/Clinic-Appoinment/doctor1.jpg',
         slots:[
             '2025-12-15T10:00:00',
             '2025-12-15T11:00:00',
@@ -23,7 +23,7 @@ const doctors = [
         experience: 9,
         location: 'Thiruvananthapuram',
         about: 'Dermatologist with interest in cosmetic dermatology and acne management.',
-        image: '/doctor2.jpg',
+        image: '/Clinic-Appoinment/doctor2.jpg',
         slots:[
             '2025-12-15T09:30:00',
             '2025-12-15T13:00:00',
@@ -38,7 +38,7 @@ const doctors = [
         experience: 11,
         location: 'Kottayam',
         about: 'Dermatologist with interest in cosmetic dermatology and acne management.',
-        image: '/doctor3.jpg',
+        image: '/Clinic-Appoinment/doctor3.jpg',
         slots:[
             '2025-12-16T10:00:00',
             '2025-12-16T12:00:00',
@@ -53,7 +53,7 @@ const doctors = [
         experience: 8,
         location: 'Kozhikode',
         about: 'Child care specialist with experience in newborn and adolescent health.',
-        image: '/doctor4.jpg',
+        image: '/Clinic-Appoinment/doctor4.jpg',
         slots: [
             '2025-12-15T10:30:00',
             '2025-12-16T11:00:00',
@@ -68,7 +68,7 @@ const doctors = [
         experience: 12,
         location: 'Thrissur',
         about: 'MBBS, MD (Cardiology). Focus on non-invasive cardiology and lifestyle medicine.',
-        image: '/doctor5.jpg',
+        image: '/Clinic-Appoinment/doctor5.jpg',
         slots: [
             '2025-12-15T09:00:00',
             '2025-12-15T12:00:00',
@@ -83,7 +83,7 @@ const doctors = [
         experience: 14,
         location: 'Ernakulam',
         about: 'Specialist in women’s health, pregnancy care, and infertility treatment.',
-        image: '/doctor6.jpg',
+        image: '/Clinic-Appoinment/doctor6.jpg',
         slots: [
             '2025-12-16T10:00:00',
             '2025-12-17T13:00:00',
@@ -98,7 +98,7 @@ const doctors = [
         experience: 9,
         location: 'Alappuzha',
         about: 'Specialist in women’s health, pregnancy care, and infertility treatment.',
-        image: '/doctor7.jpg',
+        image: '/Clinic-Appoinment/doctor7.jpg',
         slots: [
             '2025-12-15T11:30:00',
             '2025-12-16T14:00:00',

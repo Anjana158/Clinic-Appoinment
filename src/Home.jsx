@@ -17,7 +17,7 @@ function Home() {
                         <Link className='btn btn-primary' to='/doctors'>Find Doctors</Link>
                     </div>
                     <div className='col-md-5 d-none d-md-block'>
-                        <img src="clinic.jpg" alt="clinic" style={{ width:'100%'}} />
+                        <img src="/Clinic-Appoinment/clinic.jpg" alt="clinic" style={{ width:'100%'}} />
                     </div>
                 </div>
             </div>
