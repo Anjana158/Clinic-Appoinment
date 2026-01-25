@@ -6,7 +6,7 @@ const DoctorCard = ({doc}) => {
     const sampleSlot = doc.slots && doc.slots.length ? format(new Date(doc.slots[0]), 'dd MMM, yyy - hh:mm a') : 'No slots';
   return (
     <div className='card card-doctor'>
-        <img src={`${import.meta.env.BASE_URL}${doctor.image}`} className='doctor-img' alt="{doc.name}" />
+        <img src={doc.image} className='doctor-img' alt="{doc.name}" />
         <div className='card-body'>
             <h5 className='card-title'>{doc.name}</h5>
             <p className='mb-1 text-muted'>{doc.special} | {doc.experience} yrs</p>

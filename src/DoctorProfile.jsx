@@ -15,7 +15,7 @@ function DoctorProfile() {
     <div className='container py-4'>
         <div className='row'>
             <div className='col-md-4'>
-                <img src={`${import.meta.env.BASE_URL}${doctor.image}`} alt="{doc.name}" className='doctor-img' />
+                <img src={doc.image} alt="{doc.name}" className='doctor-img' />
             </div>
             <div className='col-md-8'>
                 <h2>{doc.name}</h2>
