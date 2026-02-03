@@ -21,7 +21,7 @@ function App() {
         <Navbar />
           <main className="flex-grow-1">
             <Routes>
-              <Route path="/" element={<Home />} />
+              <Route path="/Clinic-Appoinment" element={<Home />} />
               <Route path="/doctors" element={<Doctors />} />
               <Route path="/doctor/:id" element={<DoctorProfile />} />
               <Route path="/book/:id" element={<BookAppoinment />} />
